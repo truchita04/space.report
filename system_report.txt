@@ -1,0 +1,17 @@
+
+MEMORY AND DISK USAGE REPORT
+Generated on: 2026-04-07 17:51:55.281025
+
+---------------- MEMORY (RAM) ----------------
+Total Memory : 15.44 GB
+Used Memory  : 11.12 GB
+Free Memory  : 4.32 GB
+Usage        : 72.0 %
+
+---------------- DISK SPACE -----------------
+Total Disk   : 475.16 GB
+Used Disk    : 167.12 GB
+Free Disk    : 308.04 GB
+Usage        : 35.2 %
+
+------------------------------------------------
